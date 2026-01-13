@@ -1,4 +1,5 @@
 .context-menu {
+  background: #0e0f14;
   display: none;
   justify-content: center;
   width: 100%;
@@ -10,10 +11,6 @@
   right: 0;
   transform: none;
   z-index: 5;
-  background-image: url(../img/context/context-bg-mob.jpg);
-  background-repeat: no-repeat;
-  background-position: top center;
-  background-size: cover;
 }
 
 .context-nav {
@@ -25,27 +22,25 @@
 .context-nav-list {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 8px;
+  align-items: start;
+  gap: 44px;
+}
+
+.context-list-item {
 }
 
 .context-list-link {
   display: flex;
   justify-content: center;
   align-items: center;
-  border-radius: 50px;
-  padding: 8px 12px;
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 400;
-  font-size: 15px;
-  line-height: 1.4;
-  text-transform: uppercase;
-  text-align: center;
-  color: #fff;
+  font-size: 16px;
+  color: #d1d5db;
   transition: color 0.3s ease-in-out;
 
   &:active {
-    color: #de4547;
+    color: #e63946;
   }
 }
 

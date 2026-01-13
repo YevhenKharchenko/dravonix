@@ -1,6 +1,5 @@
 .header {
-  backdrop-filter: blur(16px);
-  background: #160d07;
+  background: #0e0f14;
   padding: 6px 0;
   position: fixed;
   width: 100%;
@@ -41,20 +40,17 @@
   @include media(desktop) {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 50px;
   }
 }
 
 .nav-list-link {
   border-radius: 50px;
   padding: 8px 12px;
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 400;
-  font-size: 15px;
-  line-height: 1.4;
-  text-transform: uppercase;
-  text-align: center;
-  color: #fff;
+  font-size: 16px;
+  color: #d1d5db;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -64,7 +60,7 @@
   &:focus,
   &:active,
   &.active {
-    color: #de4547;
+    color: #e63946;
   }
 }
 
