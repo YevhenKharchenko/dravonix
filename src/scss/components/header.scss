@@ -7,7 +7,7 @@
   z-index: 10;
 
   @include media(desktop) {
-    padding: 20px 0;
+    padding: 2px 0;
   }
 }
 
@@ -19,18 +19,20 @@
 .nav {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: end;
 
   @include media(desktop) {
+    justify-content: space-between;
   }
 }
 
 .header-logo-link {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  display: none;
 
   @include media(desktop) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
   }
 }
 

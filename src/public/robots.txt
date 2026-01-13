@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://playnith.online/sitemap.xml
+Sitemap: https://dravonix.pro/sitemap.xml
