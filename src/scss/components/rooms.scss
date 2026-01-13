@@ -1,16 +1,23 @@
 .rooms-section {
-  padding-top: 64px;
-  padding-bottom: 64px;
+  @include media(desktop) {
+  }
+}
+
+.rooms-bg-wrapper {
+  padding-top: 80px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+  overflow: hidden;
+  position: relative;
 
   @include media(desktop) {
-    padding-top: 104px;
-    padding-bottom: 104px;
+    padding-top: 150px;
+    max-width: 1440px;
   }
 }
 
 .rooms-container {
-  @include media(desktop) {
-  }
 }
 
 .rooms-title {
@@ -18,118 +25,123 @@
   }
 }
 
-.rooms-list {
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
+.rooms-swiper-container {
+  max-width: 335px;
+  margin-left: auto;
+  margin-right: auto;
 
   @include media(desktop) {
+    max-width: 1440px;
+  }
+}
+
+.rooms-swiper-container.show {
+  visibility: visible;
+}
+
+.rooms-list {
+  @include media(desktop) {
+    display: flex;
     flex-direction: row;
     align-items: start;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 20px;
   }
 }
 
 .rooms-list-item {
+  max-width: 335px;
+  width: 100%;
+  display: flex !important;
+  flex-direction: column;
+  min-height: 698px;
+
   @include media(desktop) {
     display: flex;
     flex-direction: column;
     width: 100%;
-    max-width: 608px;
-    min-height: 671px;
+    max-width: 413px;
+    min-height: 724px;
   }
 }
 
 .rooms-img {
   margin-left: auto;
   margin-right: auto;
-  margin-bottom: 24px;
+  margin-bottom: 18px;
 
   @include media(desktop) {
   }
 }
 
 .rooms-item-title {
-  font-family: 'Manrope', sans-serif;
-  font-weight: 600;
-  font-size: 28px;
-  line-height: 1.4;
-  text-transform: uppercase;
+  font-family: 'Cinzel', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
   color: #fff;
-  margin-bottom: 4px;
-
-  @include media(desktop) {
-  }
-}
-
-.rooms-item-subtitle {
-  font-family: 'Manrope', sans-serif;
-  font-weight: 400;
-  font-size: 14px;
-  line-height: 1.4;
-  color: #de4547;
-  margin-bottom: 24px;
+  margin-bottom: 21px;
 
   @include media(desktop) {
   }
 }
 
 .rooms-item-text {
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 400;
   font-size: 16px;
-  line-height: 1.4;
-  color: #c3c3c3;
+  line-height: 1.5;
+  color: #d1d5db;
+  margin-bottom: 16px;
 
   @include media(desktop) {
-    font-size: 18px;
   }
 }
 
-.rooms-item-bottom-text {
-  margin-top: 24px;
-  margin-bottom: 24px;
+.rooms-item-bottom-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-top: auto;
 
   @include media(desktop) {
-    margin-bottom: 40px;
   }
 }
 
 .rooms-item-features-wrapper {
   display: flex;
-  align-items: center;
-  gap: 16px;
+  flex-direction: column;
+  gap: 18px;
 
   @include media(desktop) {
-    gap: 24px;
-    justify-content: end;
-    margin-top: auto;
   }
 }
 
 .rooms-features-item {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
 
   @include media(desktop) {
   }
 }
 
 .rooms-icon {
-  min-width: 20px;
+  min-width: 24px;
 
   @include media(desktop) {
   }
 }
 
 .rooms-item-features-text {
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 400;
-  font-size: 14px;
-  line-height: 1.4;
-  color: #adadaf;
+  font-size: 12px;
+  color: #d1d5db;
 
   @include media(desktop) {
   }
+}
+
+.rooms-btn {
+  margin: 0;
 }
